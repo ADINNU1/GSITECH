@@ -65,7 +65,7 @@ footer{background:var(--dark);padding:56px 8% 26px}.fg{display:grid;grid-templat
 .si h4{font-size:.85rem;font-weight:600;color:#fff;margin-bottom:6px}.si p{font-size:.76rem;color:rgba(255,255,255,.5);line-height:1.65;font-weight:300}
 
 /* ACTIVITY CARDS */
-.act-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.act-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .act-card{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;box-shadow:var(--shadow-card);transition:all .3s;display:block;text-decoration:none;color:inherit}
 .act-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(27,122,27,.25)}
 .act-photo{height:210px;overflow:hidden;position:relative}
@@ -121,7 +121,7 @@ footer{background:var(--dark);padding:56px 8% 26px}.fg{display:grid;grid-templat
 .cta-banner h2{font-family:var(--ffs);font-size:clamp(1.4rem,2.4vw,1.9rem);color:#fff;font-weight:600}.cta-banner p{color:rgba(255,255,255,.8);font-size:.85rem;margin-top:5px}
 .btn-wh{display:inline-flex;align-items:center;gap:7px;padding:12px 24px;background:#fff;color:var(--green);font-size:.76rem;font-weight:700;text-decoration:none;border-radius:3px;white-space:nowrap;transition:all .2s}.btn-wh:hover{background:var(--cream);transform:translateY(-1px)}
 
-@media(max-width:1100px){.svc-grid{grid-template-columns:repeat(2,1fr)}.photo-strip{grid-template-columns:1fr 1fr;height:auto}}
+@media(max-width:1100px){.svc-grid{grid-template-columns:repeat(2,1fr)}.act-grid{grid-template-columns:repeat(2,1fr)}.photo-strip{grid-template-columns:1fr 1fr;height:auto}}
 @media(max-width:900px){.about-wrap{grid-template-columns:1fr}.about-imgs{height:280px}.fg{grid-template-columns:1fr;gap:32px}}
 @media(max-width:768px){.nav-links,.nav-r{display:none}.hbg{display:flex}.hero{grid-template-columns:1fr}.hero-r{height:320px}.hero-l{padding:52px 6% 40px}.strip{grid-template-columns:1fr}.si{border-right:none;border-bottom:1px solid rgba(255,255,255,.08)}.si:last-child{border-bottom:none}.act-grid{grid-template-columns:1fr}.svc-grid{grid-template-columns:1fr}.cta-banner{flex-direction:column;text-align:center}.sec{padding:56px 6%}.act-collage{grid-template-columns:1.1fr 1fr}}
 </style>
@@ -222,13 +222,23 @@ footer{background:var(--dark);padding:56px 8% 26px}.fg{display:grid;grid-templat
         <div class="act-footer"><span class="act-status">Ongoing</span><span class="act-more">Learn More <i class="fa-solid fa-arrow-right"></i></span></div>
       </div>
     </a>
-    <a href="services.html#training" class="act-card reveal">
-      <div class="act-photo"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/seminar class.jpg" alt="Training"><div class="act-badge">Active</div></div>
+    <a href="services.html#livestock" class="act-card reveal">
+      <div class="act-photo"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/poultry5.jpg" alt="Livestock Development"><div class="act-badge">Active</div></div>
       <div class="act-body">
         <div class="act-no">03</div>
-        <div class="act-ico"><i class="fa-solid fa-chalkboard-user"></i></div>
-        <h4>Training Activities</h4>
-        <p>Since 2015, we have delivered capacity building services targeting producers, processors, and agro-dealers across cassava, aquaculture, and poultry value chains in Ondo and Oyo States.</p>
+        <div class="act-ico"><i class="fa-solid fa-cow"></i></div>
+        <h4>Livestock Development</h4>
+        <p>Hands-on enterprise training for livestock producers, processors, and marketers — covering goats, pigs, poultry, and cattle production and marketing across Ondo and Oyo States.</p>
+        <div class="act-footer"><span class="act-status">Ongoing</span><span class="act-more">Learn More <i class="fa-solid fa-arrow-right"></i></span></div>
+      </div>
+    </a>
+    <a href="services.html#agribusiness" class="act-card reveal">
+      <div class="act-photo"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/farm%20equipment%20in%20action.jpg" alt="Agribusiness Services"><div class="act-badge">Active</div></div>
+      <div class="act-body">
+        <div class="act-no">04</div>
+        <div class="act-ico"><i class="fa-solid fa-briefcase"></i></div>
+        <h4>Agribusiness Services</h4>
+        <p>Expert advisory, strategic planning, and feasibility support for governments, NGOs, and private sector players looking to invest in or scale agricultural enterprises.</p>
         <div class="act-footer"><span class="act-status">Ongoing</span><span class="act-more">Learn More <i class="fa-solid fa-arrow-right"></i></span></div>
       </div>
     </a>
