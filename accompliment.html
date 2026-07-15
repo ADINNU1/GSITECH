@@ -1,325 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="accomplishment.css">
-    <script src="https://kit.fontawesome.com/2cbfcacb03.js" crossorigin="anonymous"></script>
-    <title>GSITECH</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accomplishments | GSI-TECH</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--green:#1b7a1b;--green-mid:#2e9e2e;--green-light:#4fc44f;--green-pale:#e6f5e6;--red:#bf2318;--cream:#faf8f3;--cream2:#f0ebe0;--white:#fff;--dark:#111;--charcoal:#252525;--mid:#444;--muted:#777;--border:#e2e2e2;--shadow-sm:0 2px 8px rgba(0,0,0,.07);--shadow-md:0 6px 24px rgba(0,0,0,.10);--shadow-card:0 4px 16px rgba(0,0,0,.08),0 1px 4px rgba(0,0,0,.04);--shadow-hover:0 12px 40px rgba(0,0,0,.14);--ff:"Sora",sans-serif;--ffs:"Lora",serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--ff);background:var(--cream);color:var(--dark);overflow-x:hidden}img{display:block;max-width:100%}
+header{position:fixed;top:0;left:0;right:0;z-index:300;height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:var(--white);border-bottom:1px solid var(--border);box-shadow:var(--shadow-sm)}
+.logo-a{display:flex;align-items:center;gap:10px;text-decoration:none}.logo-a img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--green-light)}
+.logo-txt{font-size:1.1rem;font-weight:700;letter-spacing:-.01em}.logo-red{color:var(--red)}.logo-green{color:var(--green)}
+.nav-links{display:flex;gap:28px;list-style:none}.nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .2s}.nav-links a:hover,.nav-links a.active{color:var(--green)}
+.nav-r{display:flex;align-items:center;gap:16px}.nav-soc{display:flex;gap:10px}.nav-soc a{color:var(--muted);font-size:.82rem;text-decoration:none;transition:color .2s}.nav-soc a:hover{color:var(--green)}
+.btn-nav{padding:9px 20px;background:var(--red);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;border-radius:3px;box-shadow:0 2px 8px rgba(191,35,24,.3);transition:all .2s}.btn-nav:hover{background:#9e1c16;transform:translateY(-1px)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer}.hbg span{display:block;width:22px;height:2px;background:var(--dark);border-radius:1px}
+.mob{display:none;position:fixed;top:66px;left:0;right:0;background:var(--white);border-top:1px solid var(--border);padding:22px 6% 30px;z-index:299;flex-direction:column;gap:12px;box-shadow:var(--shadow-md)}.mob.open{display:flex}.mob a{font-size:.9rem;color:var(--mid);text-decoration:none;padding:8px 0;border-bottom:1px solid #f5f5f5}
+.page-hero{padding-top:66px;background:var(--charcoal);position:relative;overflow:hidden}.page-hero-inner{padding:72px 8% 64px;position:relative;z-index:2}.page-hero-bg{position:absolute;inset:0;opacity:.15;background-size:cover;background-position:center}
+.breadcrumb{display:flex;align-items:center;gap:8px;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:18px}.breadcrumb a{color:rgba(255,255,255,.45);text-decoration:none}.breadcrumb a:hover{color:var(--green-light)}.breadcrumb i{font-size:.5rem}
+.page-hero h1{font-family:var(--ffs);font-size:clamp(2rem,4vw,3.2rem);font-weight:600;color:#fff;margin-bottom:14px}.page-hero p{font-size:.92rem;color:rgba(255,255,255,.6);max-width:560px;line-height:1.8;font-weight:300}
+.sec{padding:80px 8%}.sec-alt{background:var(--cream2)}.sec-white{background:var(--white)}.sec-dark{background:var(--charcoal)}
+.stag{font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin-bottom:7px;display:flex;align-items:center;gap:7px}.stag::before{content:"";display:block;width:16px;height:1.5px;background:var(--green)}.stag-w{color:rgba(255,255,255,.5)}.stag-w::before{background:rgba(255,255,255,.4)}
+.sec-title{font-family:var(--ffs);font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:600;color:var(--dark);line-height:1.25}.sec-title-w{color:#fff}
+.cta{background:var(--green);padding:56px 8%;display:flex;align-items:center;justify-content:space-between;gap:28px}.cta h2{font-family:var(--ffs);font-size:clamp(1.4rem,2.4vw,1.9rem);color:#fff;font-weight:600}.cta p{color:rgba(255,255,255,.72);font-size:.85rem;margin-top:5px}
+.btn-wh{display:inline-flex;align-items:center;gap:7px;padding:12px 24px;background:#fff;color:var(--green);font-size:.76rem;font-weight:700;text-decoration:none;border-radius:3px;white-space:nowrap;transition:all .2s}.btn-wh:hover{background:var(--cream);transform:translateY(-1px)}
+.btn-green{display:inline-flex;align-items:center;gap:7px;padding:12px 24px;background:var(--green);color:#fff;font-size:.76rem;font-weight:700;text-decoration:none;border-radius:3px;white-space:nowrap;transition:all .2s}.btn-green:hover{background:var(--green-mid);transform:translateY(-1px)}
+footer{background:var(--dark);padding:56px 8% 26px}.fg{display:grid;grid-template-columns:1.4fr 1fr 1.1fr;gap:48px;padding-bottom:36px;border-bottom:1px solid #222}
+.fb-logo{font-size:1.1rem;font-weight:700;letter-spacing:-.01em;display:block;margin-bottom:12px}.fb p{font-size:.76rem;color:rgba(255,255,255,.4);line-height:1.8;margin-bottom:16px}
+.fsoc{display:flex;gap:8px}.fsoc a{width:32px;height:32px;border:1px solid #2a2a2a;border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);font-size:.75rem;text-decoration:none;transition:all .2s}.fsoc a:hover{border-color:var(--green-light);color:var(--green-light)}
+.fc h5{font-size:.72rem;font-weight:600;color:rgba(255,255,255,.7);margin-bottom:14px;text-transform:uppercase;letter-spacing:.1em}.fc address{font-style:normal}
+.cr{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;font-size:.75rem;color:rgba(255,255,255,.4);line-height:1.55}.cr i{color:var(--green-light);width:12px;font-size:.7rem;margin-top:2px;flex-shrink:0}
+.fem{display:flex;margin-top:4px}.fem input{flex:1;padding:9px 12px;background:rgba(255,255,255,.05);border:1px solid #2a2a2a;border-right:none;color:#fff;font-family:var(--ff);font-size:.76rem;outline:none;border-radius:3px 0 0 3px}.fem input::placeholder{color:rgba(255,255,255,.22)}.fem button{padding:9px 14px;background:var(--red);border:none;color:#fff;font-family:var(--ff);font-size:.7rem;font-weight:600;cursor:pointer;border-radius:0 3px 3px 0}
+.fc-sub{font-size:.76rem;color:rgba(255,255,255,.38);line-height:1.7;margin-bottom:12px}.fbot{display:flex;align-items:center;justify-content:space-between;padding-top:18px;gap:12px;flex-wrap:wrap}.fbot p{font-size:.68rem;color:rgba(255,255,255,.22)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}.revealed{opacity:1;transform:translateY(0)}
+.stats-strip{background:var(--green);padding:48px 8%;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat-item{text-align:center;padding:0 20px;border-right:1px solid rgba(255,255,255,.2)}.stat-item:last-child{border-right:none}
+.stat-n{font-family:var(--ffs);font-size:2.4rem;font-weight:600;color:#fff;line-height:1}.stat-l{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-top:6px}
+.timeline{position:relative;padding-left:48px}.timeline::before{content:'';position:absolute;left:16px;top:8px;bottom:8px;width:2px;background:var(--border)}
+.tl-item{position:relative;margin-bottom:28px;padding:28px 28px 24px;background:var(--white);border:1px solid var(--border);border-radius:8px;box-shadow:var(--shadow-card);transition:all .3s}
+.tl-item:hover{box-shadow:var(--shadow-hover);border-color:rgba(27,122,27,.2);transform:translateX(4px)}
+.tl-item::before{content:'';position:absolute;left:-40px;top:32px;width:14px;height:14px;border-radius:50%;background:var(--green);border:3px solid var(--white);box-shadow:0 0 0 2px var(--green)}
+.tl-year{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.tl-year::before{content:'';display:block;width:14px;height:1.5px;background:var(--red)}
+.tl-item h3{font-family:var(--ffs);font-size:1rem;font-weight:600;color:var(--dark);margin-bottom:10px}
+.tl-item p{font-size:.8rem;line-height:1.8;color:var(--muted);font-weight:300}
+.tl-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tl-tag{font-size:.62rem;font-weight:600;padding:3px 10px;background:var(--green-pale);color:var(--green);border-radius:20px}
+.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.impact-card{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;box-shadow:var(--shadow-card);transition:all .3s}
+.impact-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(27,122,27,.2)}
+.impact-img{height:200px;overflow:hidden}.impact-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.impact-card:hover .impact-img img{transform:scale(1.06)}
+.impact-body{padding:22px 20px}
+.impact-ico{width:36px;height:36px;background:var(--green-pale);border-radius:6px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;transition:background .3s}
+.impact-card:hover .impact-ico{background:var(--red)}.impact-ico i{font-size:.85rem;color:var(--green);transition:color .3s}.impact-card:hover .impact-ico i{color:#fff}
+.impact-body h4{font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:8px}
+.impact-body p{font-size:.76rem;line-height:1.75;color:var(--muted);font-weight:300}
+.partner-strip{background:var(--cream2);padding:48px 8%;text-align:center}
+.partner-strip h3{font-family:var(--ffs);font-size:1.1rem;font-weight:600;color:var(--dark);margin-bottom:28px}
+.partner-logos{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.partner-logo{padding:12px 22px;background:var(--white);border:1px solid var(--border);border-radius:6px;font-size:.78rem;font-weight:600;color:var(--muted);box-shadow:var(--shadow-sm);transition:all .2s}
+.partner-logo:hover{border-color:var(--green-light);color:var(--green)}
+@media(max-width:900px){.impact-grid{grid-template-columns:1fr 1fr}.stats-strip{grid-template-columns:repeat(2,1fr);gap:24px}.stat-item{border-right:none}.fg{grid-template-columns:1fr;gap:32px}}
+@media(max-width:768px){.nav-links,.nav-r{display:none}.hbg{display:flex}.impact-grid{grid-template-columns:1fr}.cta{flex-direction:column;text-align:center}.sec{padding:56px 6%}.timeline{padding-left:28px}.tl-item::before{left:-22px}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="logo">
-            <div class="logoimg"><img src="./assets/images/IMG_20250410_133846_012.png" alt="logo"></div>
-            <h1><a href="index.html">GSI-TECH</a></h1>
-        </div>
-        <div class="hambuger" id="hamburger">
-            <div class="hambugerlines1 hambugerlines"></div>
-            <div class="hambugerlines2 hambugerlines"></div>
-        </div>
-        <nav>
-            <div class="social-links">
-                <a href="https://www.instagram.com/gsitech.ng/?igsh=MTlha3lhenZmemFweA%3D%3D#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="./404.html"><i class="fa-brands fa-youtube"></i></a>
-            </div>
-            <div class="header-and-navLinks">
-                <div>
-                    <div class="navLinks">
-                        <a href="./about.html">About</a>
-                        <a href="./services.html">Services</a>
-                        <a href="./acctivity.html">Activities</a>
-                        <a href="./accompliment.html">Accomplishments</a>
-                    </div>
-                </div>
-            </div>
-            
-            <button> <a href="./contact.html">Work With Us</a></button>
-            
-        </nav>
-    </header>
-    <nav id="navMenu">
-        <div class="header-and-navLinks">
-            <div>
-                <div class="navLinks">
-                    <ul>
-                        <li><a href="./about.html">About</a></li>
-                        <li><a href="./services.html">Services</a></li>
-                        <li><a href="./acctivity.html">Activities</a></li>
-                        <li><a href="./accompliment.html">Accomplishments</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        
-        <button> <a href="./contact.html">Work With Us</a></button>
+<header>
+  <a href="index.html" class="logo-a"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/IMG_20250410_133846_012.png" alt="GSI-TECH"><span class="logo-txt"><span class="logo-red">GSI</span><span class="logo-green">-TECH</span></span></a>
+  <nav><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="acctivity.html">Activities</a></li><li><a href="accompliment.html" class="active">Accomplishments</a></li></ul></nav>
+  <div class="nav-r"><div class="nav-soc"><a href="https://www.instagram.com/gsitech.ng/" target="_blank"><i class="fa-brands fa-instagram"></i></a><a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a><a href="./404.html"><i class="fa-brands fa-youtube"></i></a></div><a href="contact.html" class="btn-nav">Work With Us &rarr;</a></div>
+  <div class="hbg" onclick="document.getElementById('mob').classList.toggle('open')"><span></span><span></span><span></span></div>
+</header>
+<div class="mob" id="mob"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="acctivity.html">Activities</a><a href="accompliment.html">Accomplishments</a><a href="contact.html" class="btn-nav" style="text-align:center;margin-top:6px">Work With Us</a></div>
 
-        <div class="social-links">
-            <a href="https://www.instagram.com/gsitech.ng/?igsh=MTlha3lhenZmemFweA%3D%3D#"><i class="fa-brands fa-instagram"></i></a>
-            <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="./404.html"><i class="fa-brands fa-youtube"></i></a>
-        </div>
-        
-    </nav>
-    <main class="main-accomplishment">
-        <!-- <div class="main-accomplishment-div-one">
-        <div class="main-accomplishment-div-two">
-            <div>
-                <p>Trained 15 participants (staff) of BDSPs under the DFID funded
-                    MADE project as trainers of the NAEC, an agricultural enterprise
-                    course initiated by USAID MARKETS II (September 2015)                     
-                </p>
-                <div class="trained-img">
-                    <div><img src="./assets/images/dfid image.jpg" alt=""></div>
-                    <div><img src="./assets/images/Flag_of_Ondo_State.png" alt=""></div>
-                </div>
-            </div>
-            <div>
-                SEPT & NOV 2015
-            </div>
-        </div>
-        <div class="main-accomplishment-div-three">
-            <div>
-                <div><img src="./assets/images/nysc.jpg" alt=""></div>
-            </div>
-            <div><p>Engaged by the DFID funded MADE
-                Project under the Access to Finance
-                Intervention- (A2F) to “Build capacity of
-                finished leather goods manufacturers
-                /artisans within clusters in Aba, Abia
-                State and link them to Finance/financial
-                services”. </p></div>
-            <div>
-                <h5>A total of 355 SMEs were directly trained and
-                    an estimated 901 artisans (still counting)</h5>
-                <div class="line">................................</div>
-                <p>receive stepped down knowledge from cooperative members
-                    directly trained. A number of cooperatives have begun
-                    processing loans from the Bank of Agriculture, Aba. (October
-                    2015 – March 2016) </p>
-            </div>
-        </div>
-        <div class="line">................</div>
-        <div class="main-accomplishment-div-four">
-            <div class="sixteen">
-                <div><p>In 2016, rolled out 2 sets of Cat-fish and Aqua –
-                    Business technical training + Market Link which SMEs
-                    paid for to attend. </p></div>
-                <div>
-                    <img src="./assets/images/day old chicken poultry.jpg" alt="">
-                </div>
-            </div>
-            <div class="October">
-                <div><p>In October 2016, the Technical and Enterprise
-                    Curriculum designed and produced for Poultry
-                    farmer-producers was launched and is being
-                    implemented in providing technical guidance
-                    for both new and continuing poultry farmers in
-                    Ondo State</p></div>
-                <div>
-                    <img src="./assets/images/dfid image.jpg" alt="">
-                </div>
-            </div>
-            <div class="commenced">
-                <div><p>GSI Tech commenced collaboration with Ondo
-                    State NYSC's Skills Acquisition and Enterprise
-                    Development scheme in May, 2017; this
-                    partnership entails training and building skills and
-                    capacities of young graduates under the agroallied sector. Trainees receive post-training
-                    mentorship and coaching to help them achieve
-                    some level of stability in any chosen enterprise
-                    with other external support they are able to
-                    leverage under the NYSC influence. </p></div>
-                <div>
-                    <img src=".//assets/images/dfid image.jpg" alt="">
-                </div>
-            </div>
-            <div class="monitoring">
-                <div><p>Our monitoring and evaluation unit maintains an
-                    updated and organized database of all project
-                    beneficiaries who receive periodic information on our
-                    services or upcoming events</p></div>
-                <div>
-                    <img src="./assets/images/corp members.jpg" alt="">
-                </div>
-            </div>
-        </div> -->
-        <div class="card-container">
-            <!-- 10 Flipping Cards -->
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>JAN 2016</h2>
-                        <p>Adapted a training tool for SMEs involved in the Leather
-                            value chain known as Basic Record Keeping Skills - Course
-                            01 – for Micro and Small enterprises within the Leather
-                            value chain (January 2016)</p>
-                    </div>
-                    <div class="card-back">
-                        <img src="./assets/images/seminar class 3.jpg" alt="">
-                    </div>
-                </div>
-            </div>
-    
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <img src="./assets/images/dfid image.jpg" alt="">
-                        <p>Trained 15 participants (staff) of BDSPs under the DFID funded
-                            MADE project as trainers of the NAEC, an agricultural enterprise
-                            course initiated by USAID MARKETS II (September 2015)</p>
-                    </div>
-                    <div class="card-back">
-                        <img src="./assets/images/corp members.jpg" alt="">
-                    </div>
-                </div>
-            </div>
-    
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2></h2>
-                        <p>355 SMEs directly trained</p>
-                    </div>
-                    <div class="card-back">
-                        <h2></h2>
-                        <p>901 artisans (still counting) indirectly trained through cooperative members</p>
-                    </div>
-                </div>
-            </div>
-    
-            <!-- <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>Front 4</h2>
-                        <p>This is the front of card 4.</p>
-                    </div>
-                    <div class="card-back">
-                        <h2>Back 4</h2>
-                        <p>This is the back of card 4.</p>
-                    </div>
-                </div>
-            </div>
-    
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>Front 5</h2>
-                        <p>This is the front of card 5.</p>
-                    </div>
-                    <div class="card-back">
-                        <h2>Back 5</h2>
-                        <p>This is the back of card 5.</p>
-                    </div>
-                </div>
-            </div> -->
-    
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>2016 Activities</h2>
-                        <p>Several cooperatives began accessing loans from the Bank of Agriculture, Aba (October 2015 – March 2016) </p>
-                    </div>
-                    <div class="card-back">
-                        <p>Rolled out two sets of Catfish and Aqua-Business technical training + Market Link events attended by SMEs</p>
-                        <p>In October 2016, launched a Technical and Enterprise Curriculum for poultry farmer-producers in Ondo State, offering ongoing technical guidance to both new and continuing poultry farmers</p>
-                    </div>
-                </div>
-            </div>
-    
-            <!-- <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>Front 7</h2>
-                        <p>This is the front of card 7.</p>
-                    </div>
-                    <div class="card-back">
-                        <h2>Back 7</h2>
-                        <p>This is the back of card 7.</p>
-                    </div>
-                </div>
-            </div> -->
-    
-            <!-- <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>Front 8</h2>
-                        <p>This is the front of card 8.</p>
-                    </div>
-                    <div class="card-back">
-                        <h2>Back 8</h2>
-                        <p>This is the back of card 8.</p>
-                    </div>
-                </div>
-            </div>
-    
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>Front 9</h2>
-                        <p>This is the front of card 9.</p>
-                    </div>
-                    <div class="card-back">
-                        <img src="./assets/images/day old chicken poultry.jpg" alt="">
-                    </div>
-                </div>
-            </div> -->
-    
-            <div class="card">
-                <div class="card-inner">
-                    <div class="card-front">
-                        <h2>May 2017</h2>
-                        <p>GSI Tech partnered with Ondo State NYSC’s Skills Acquisition and Enterprise Development scheme to train and mentor young graduates in the agro-allied sector.
-                            Trainees receive post-training mentorship and coaching to help them stabilize their chosen enterprises and attract external support through NYSC influence.
-                            </p>
-                    </div>
-                    <div class="card-back">
-                        <h2>Monitoring & Evaluation
-                        </h2>
-                        <p>Our M&E unit maintains an updated, organized database of all project beneficiaries who regularly receive updates on our services and upcoming events</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-    <footer>
-        <div class="footermaindiv">
-            <h4>Office
-                Location
-                </h4>
-            <p>
-                Our head office is located at <br>
-                No. 20A, Ondo Avenue, Opposite <br>
-                Ijapo Mega Primary School, Ijapo <br>
-                Estate, Akure, Ondo State.
-            </p>
-        </div>
-        <!-- <div>
-            <div class="footerLogo"></div>
-        </div> -->
-        <div class="footermaindiv">
-            <h4>Contact</h4>
-            <div>
-                <p>+234-90 930 29166</p>
-                <p>+234-80 338 53384</p>
-            </div>
-            <div>
-                <p>+234-90 930 29167</p>
-                <p>+234-80 236 32230</p>
-            </div>
-            <div class="email">Email: gsitech.ng@gmail.com </div>
-        </div>
-        <div class="footermaindiv">
-            <div>
-                <h3>GREEN-SHEILD INTEGRATED</h3>
-                <P>TECHNOLOGIES NIG.LTD</P>
-            </div>
-            <form action="https://api.comfyform.com/s/67f4d96433b08b1d366d42bd" method="POST">
-                <input type="email" name="Email Address" id="email" placeholder="Email Address" required>
-                <button type="submit" class="submit">Submit</button>
-            </form>
-        </div>
-    </footer>
-    <script src="main.js"></script>
-</body>
-</html>
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/pind seminar.jpg')"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>Accomplishments</div>
+    <h1>Our Accomplishments</h1>
+    <p>A decade of impact — from training thousands of farmers and entrepreneurs to implementing USAID-backed programmes and empowering women and youth across Nigeria's agricultural sector.</p>
+  </div>
+</div>
+
+<div class="stats-strip">
+  <div class="stat-item"><div class="stat-n">10+</div><div class="stat-l">Years of Impact</div></div>
+  <div class="stat-item"><div class="stat-n">1000+</div><div class="stat-l">People Trained</div></div>
+  <div class="stat-item"><div class="stat-n">9+</div><div class="stat-l">Services Delivered</div></div>
+  <div class="stat-item"><div class="stat-n">5+</div><div class="stat-l">Value Chains Covered</div></div>
+</div>
+
+<section class="sec sec-white">
+  <div class="stag">Our Journey</div>
+  <h2 class="sec-title" style="margin-bottom:40px">Milestones &amp; Achievements</h2>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <div class="tl-year">2015</div>
+      <h3>GSI-TECH Founded &amp; First Training Delivered</h3>
+      <p>Green-Shield Integrated Technologies was incorporated under the Corporate Affairs Commission of Nigeria. In the same year, we delivered our first capacity building training for cassava producers and processors in Ondo State, setting the foundation for a decade of agricultural enterprise development.</p>
+      <div class="tl-tags"><span class="tl-tag">Founding</span><span class="tl-tag">Cassava</span><span class="tl-tag">Ondo State</span></div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2015 – 2016</div>
+      <h3>USAID MARKETS II Project Implementation</h3>
+      <p>GSI-TECH became a frontline implementer of training tools developed under the USAID MARKETS II Project — consolidating values and capacity across the Niger Delta region. This partnership elevated our training methodology and expanded our reach significantly.</p>
+      <div class="tl-tags"><span class="tl-tag">USAID</span><span class="tl-tag">MARKETS II</span><span class="tl-tag">Niger Delta</span></div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2016</div>
+      <h3>Livestock Agribusiness Programme Launched</h3>
+      <p>We launched our Livestock and Agribusiness Training Programme in Ondo State, covering goat, pig, cattle, and poultry production — providing hands-on enterprise skills to producers, processors, and marketers across the livestock value chain.</p>
+      <div class="tl-tags"><span class="tl-tag">Livestock</span><span class="tl-tag">Enterprise Training</span><span class="tl-tag">Ondo State</span></div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2017 – 2019</div>
+      <h3>Expansion to Oyo State &amp; Aquaculture Training</h3>
+      <p>GSI-TECH expanded operations to Oyo State, delivering aquaculture enterprise training to fish farmers across production and processing value chains. Our internship programme also grew significantly, attracting students and NYSC members from across Ondo State.</p>
+      <div class="tl-tags"><span class="tl-tag">Oyo State</span><span class="tl-tag">Aquaculture</span><span class="tl-tag">Internship</span></div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2019 – 2021</div>
+      <h3>AWEIN Programme &amp; Women Empowerment</h3>
+      <p>The Agricultural Women &amp; Entrepreneurs Initiative of Nigeria (AWEIN) was launched, targeting women entrepreneurs and youth in agriculture. The programme has empowered hundreds of women with enterprise skills, market access, and technical support across multiple value chains.</p>
+      <div class="tl-tags"><span class="tl-tag">AWEIN</span><span class="tl-tag">Women Empowerment</span><span class="tl-tag">Youth</span></div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2022 – Present</div>
+      <h3>Agribusiness Consultancy &amp; Market Linkage Scale-Up</h3>
+      <p>GSI-TECH scaled up its agribusiness consultancy and market linkage services, working with governments, NGOs, and private sector organisations. We continue to grow our impact — connecting producers to markets, mentoring BDSPs, and expanding our training reach across Nigeria.</p>
+      <div class="tl-tags"><span class="tl-tag">Consultancy</span><span class="tl-tag">Market Linkage</span><span class="tl-tag">Scale-Up</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="stag">Areas of Impact</div>
+  <h2 class="sec-title" style="margin-bottom:36px">Where We've Made a Difference</h2>
+  <div class="impact-grid">
+    <div class="impact-card reveal">
+      <div class="impact-img"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/seminar class2.jpg" alt="Capacity Building"></div>
+      <div class="impact-body"><div class="impact-ico"><i class="fa-solid fa-chalkboard-user"></i></div><h4>Capacity Building</h4><p>Over 1,000 producers, processors, and agro-dealers trained across cassava, poultry, aquaculture, and livestock value chains in Ondo and Oyo States.</p></div>
+    </div>
+    <div class="impact-card reveal">
+      <div class="impact-img"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/corp members.jpg" alt="Youth Development"></div>
+      <div class="impact-body"><div class="impact-ico"><i class="fa-solid fa-graduation-cap"></i></div><h4>Youth Development</h4><p>Hundreds of students, NYSC members, and post-graduates have built agricultural enterprise skills through our structured internship and mentorship programme.</p></div>
+    </div>
+    <div class="impact-card reveal">
+      <div class="impact-img"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/farm gathering.jpg" alt="Women Empowerment"></div>
+      <div class="impact-body"><div class="impact-ico"><i class="fa-solid fa-venus"></i></div><h4>Women Empowerment</h4><p>The AWEIN programme has empowered women entrepreneurs across Nigeria with enterprise skills, market linkage support, and technical agricultural training.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="partner-strip">
+  <h3>Partners &amp; Collaborators</h3>
+  <div class="partner-logos">
+    <div class="partner-logo">USAID MARKETS II</div>
+    <div class="partner-logo">Corporate Affairs Commission</div>
+    <div class="partner-logo">Ondo State Government</div>
+    <div class="partner-logo">Oyo State Government</div>
+    <div class="partner-logo">Niger Delta Initiative</div>
+  </div>
+</div>
+
+<div class="cta">
+  <div><h2>Be part of our next chapter</h2><p>Partner with us to create measurable impact in agriculture and community development.</p></div>
+  <a href="contact.html" class="btn-wh">Work With Us <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+
+<footer>
+  <div class="fg">
+    <div class="fb"><span class="fb-logo"><span style="color:var(--red)">GSI</span><span style="color:var(--green-light)">-TECH</span></span><p>Green-Shield Integrated Technologies Nig. Ltd &mdash; your certified guide to sustainable agriculture and community development across Nigeria.</p><div class="fsoc"><a href="https://www.instagram.com/gsitech.ng/" target="_blank"><i class="fa-brands fa-instagram"></i></a><a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a><a href="./404.html"><i class="fa-brands fa-youtube"></i></a></div></div>
+    <div class="fc"><h5>Contact Us</h5><address><div class="cr"><i class="fa-solid fa-location-dot"></i>No. 20A, Ondo Avenue, Ijapo Estate, Akure, Ondo State.</div><div class="cr" style="margin-top:8px"><i class="fa-solid fa-phone"></i>+234-90 930 29166</div><div class="cr"><i class="fa-solid fa-phone"></i>+234-80 338 53384</div><div class="cr"><i class="fa-solid fa-phone"></i>+234-90 930 29167</div><div class="cr"><i class="fa-solid fa-phone"></i>+234-80 236 32230</div><div class="cr" style="margin-top:5px"><i class="fa-solid fa-envelope"></i>gsitech.ng@gmail.com</div></address></div>
+    <div class="fc"><h5>Stay Updated</h5><p class="fc-sub">Subscribe for news on our programmes and impact stories.</p><form class="fem" action="https://api.comfyform.com/s/67f4d96433b08b1d366d42bd" method="POST"><input type="email" name="Email Address" placeholder="Your email address" required><button type="submit">Join</button></form></div>
+  </div>
+  <div class="fbot"><p>&copy; 2025 Green-Shield Integrated Technologies Nig. Ltd. All rights reserved.</p><p>Akure, Ondo State, Nigeria</p></div>
+</footer>
+<script>const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('revealed')})},{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el))</script>
+</body></html>

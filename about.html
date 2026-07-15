@@ -1,255 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/2cbfcacb03.js" crossorigin="anonymous"></script>
-    <title>GSITECH</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | GSI-TECH</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--green:#1b7a1b;--green-mid:#2e9e2e;--green-light:#4fc44f;--green-pale:#e6f5e6;--red:#bf2318;--cream:#faf8f3;--cream2:#f0ebe0;--white:#fff;--dark:#111;--charcoal:#252525;--mid:#444;--muted:#777;--border:#e2e2e2;--shadow-sm:0 2px 8px rgba(0,0,0,.07);--shadow-md:0 6px 24px rgba(0,0,0,.10);--shadow-card:0 4px 16px rgba(0,0,0,.08),0 1px 4px rgba(0,0,0,.04);--shadow-hover:0 12px 40px rgba(0,0,0,.14);--ff:'Sora',sans-serif;--ffs:'Lora',serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff);background:var(--cream);color:var(--dark);overflow-x:hidden}
+img{display:block;max-width:100%}
+header{position:fixed;top:0;left:0;right:0;z-index:300;height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:var(--white);border-bottom:1px solid var(--border);box-shadow:var(--shadow-sm)}
+.logo-a{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-a img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--green-light)}
+.logo-txt{font-size:1.1rem;font-weight:700;color:var(--dark);letter-spacing:-.01em}
+.logo-red{color:var(--red)}
+.logo-green{color:var(--green)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--green)}
+.nav-r{display:flex;align-items:center;gap:16px}
+.nav-soc{display:flex;gap:10px}
+.nav-soc a{color:var(--muted);font-size:.82rem;text-decoration:none;transition:color .2s}
+.nav-soc a:hover{color:var(--green)}
+.btn-nav{padding:9px 20px;background:var(--red);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;border-radius:3px;box-shadow:0 2px 8px rgba(191,35,24,.3);transition:all .2s}
+.btn-nav:hover{background:#9e1c16;transform:translateY(-1px)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.hbg span{display:block;width:22px;height:2px;background:var(--dark);border-radius:1px}
+.mob{display:none;position:fixed;top:66px;left:0;right:0;background:var(--white);border-top:1px solid var(--border);padding:22px 6% 30px;z-index:299;flex-direction:column;gap:12px;box-shadow:var(--shadow-md)}
+.mob.open{display:flex}
+.mob a{font-size:.9rem;color:var(--mid);text-decoration:none;padding:8px 0;border-bottom:1px solid #f5f5f5}
+.page-hero{padding-top:66px;background:var(--charcoal);position:relative;overflow:hidden}
+.page-hero-inner{padding:72px 8% 64px;position:relative;z-index:2}
+.page-hero-bg{position:absolute;inset:0;background:url('https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/farm gathering.jpg') center/cover;opacity:.15}
+.breadcrumb{display:flex;align-items:center;gap:8px;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:18px}
+.breadcrumb a{color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s}
+.breadcrumb a:hover{color:var(--green-light)}
+.breadcrumb i{font-size:.5rem}
+.page-hero h1{font-family:var(--ffs);font-size:clamp(2rem,4vw,3.2rem);font-weight:600;color:#fff;margin-bottom:14px}
+.page-hero p{font-size:.92rem;color:rgba(255,255,255,.6);max-width:560px;line-height:1.8;font-weight:300}
+.sec{padding:80px 8%}
+.sec-alt{background:var(--cream2)}
+.sec-white{background:var(--white)}
+.sec-dark{background:var(--charcoal)}
+.stag{font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin-bottom:7px;display:flex;align-items:center;gap:7px}
+.stag::before{content:'';display:block;width:16px;height:1.5px;background:var(--green)}
+.stag-w{color:rgba(255,255,255,.5)}.stag-w::before{background:rgba(255,255,255,.4)}
+.sec-title{font-family:var(--ffs);font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:600;color:var(--dark);line-height:1.25}
+.sec-title-w{color:#fff}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.intro-imgs{position:relative;height:460px}
+.im-main{width:72%;height:330px;object-fit:cover;position:absolute;top:0;left:0;border-radius:6px;box-shadow:var(--shadow-md)}
+.im-sub{width:55%;height:210px;object-fit:cover;position:absolute;bottom:0;right:0;border-radius:6px;border:4px solid var(--white);box-shadow:var(--shadow-card)}
+.im-badge{position:absolute;top:50%;left:60%;transform:translate(-50%,-50%);width:64px;height:64px;background:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,.15);overflow:hidden;z-index:2}
+.im-badge img{width:50px;height:50px;object-fit:contain}
+.intro-text p{font-size:.9rem;line-height:1.9;color:var(--muted);margin-top:16px;font-weight:300}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pillar{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:28px 22px;box-shadow:var(--shadow-card);transition:all .3s}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(27,122,27,.25)}
+.pillar-icon{width:44px;height:44px;background:var(--green-pale);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;transition:background .3s}
+.pillar:hover .pillar-icon{background:var(--red)}
+.pillar-icon i{font-size:1.1rem;color:var(--green);transition:color .3s}
+.pillar:hover .pillar-icon i{color:#fff}
+.pillar h4{font-size:.9rem;font-weight:700;color:var(--dark);margin-bottom:9px}
+.pillar p{font-size:.78rem;line-height:1.8;color:var(--muted);font-weight:300}
+.obj-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.obj{display:flex;gap:14px;align-items:flex-start;padding:18px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:6px;transition:all .25s}
+.obj:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2)}
+.obj-num{font-family:var(--ffs);font-size:1.6rem;font-weight:600;color:var(--green-light);line-height:1;flex-shrink:0;width:36px}
+.obj-text h5{font-size:.82rem;font-weight:600;color:#fff;margin-bottom:4px}
+.obj-text p{font-size:.75rem;color:rgba(255,255,255,.45);line-height:1.55}
+.val-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.val{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:24px 18px;box-shadow:var(--shadow-card);text-align:center;transition:all .3s}
+.val:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:rgba(27,122,27,.2)}
+.val-icon{width:48px;height:48px;background:var(--green-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;transition:background .3s}
+.val:hover .val-icon{background:var(--red)}
+.val-icon i{font-size:1.1rem;color:var(--green);transition:color .3s}
+.val:hover .val-icon i{color:#fff}
+.val h4{font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:7px}
+.val p{font-size:.76rem;line-height:1.65;color:var(--muted);font-weight:300}
+.cta{background:var(--green);padding:56px 8%;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.cta h2{font-family:var(--ffs);font-size:clamp(1.4rem,2.4vw,1.9rem);color:#fff;font-weight:600}
+.cta p{color:rgba(255,255,255,.72);font-size:.85rem;margin-top:5px}
+.btn-wh{display:inline-flex;align-items:center;gap:7px;padding:12px 24px;background:#fff;color:var(--green);font-size:.76rem;font-weight:700;text-decoration:none;border-radius:3px;white-space:nowrap;transition:all .2s}
+.btn-wh:hover{background:var(--cream);transform:translateY(-1px)}
+footer{background:var(--dark);padding:56px 8% 26px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1.1fr;gap:48px;padding-bottom:36px;border-bottom:1px solid #222}
+.fb-logo{font-size:1.1rem;font-weight:700;letter-spacing:-.01em;display:block;margin-bottom:12px}
+.fb p{font-size:.76rem;color:rgba(255,255,255,.4);line-height:1.8;margin-bottom:16px}
+.fsoc{display:flex;gap:8px}
+.fsoc a{width:32px;height:32px;border:1px solid #2a2a2a;border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);font-size:.75rem;text-decoration:none;transition:all .2s}
+.fsoc a:hover{border-color:var(--green-light);color:var(--green-light)}
+.fc h5{font-size:.72rem;font-weight:600;color:rgba(255,255,255,.7);margin-bottom:14px;text-transform:uppercase;letter-spacing:.1em}
+.fc address{font-style:normal}
+.cr{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;font-size:.75rem;color:rgba(255,255,255,.4);line-height:1.55}
+.cr i{color:var(--green-light);width:12px;font-size:.7rem;margin-top:2px;flex-shrink:0}
+.fem{display:flex;margin-top:4px}
+.fem input{flex:1;padding:9px 12px;background:rgba(255,255,255,.05);border:1px solid #2a2a2a;border-right:none;color:#fff;font-family:var(--ff);font-size:.76rem;outline:none;border-radius:3px 0 0 3px}
+.fem input::placeholder{color:rgba(255,255,255,.22)}
+.fem button{padding:9px 14px;background:var(--red);border:none;color:#fff;font-family:var(--ff);font-size:.7rem;font-weight:600;cursor:pointer;border-radius:0 3px 3px 0}
+.fc-sub{font-size:.76rem;color:rgba(255,255,255,.38);line-height:1.7;margin-bottom:12px}
+.fbot{display:flex;align-items:center;justify-content:space-between;padding-top:18px;gap:12px;flex-wrap:wrap}
+.fbot p{font-size:.68rem;color:rgba(255,255,255,.22)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.revealed{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.intro-grid{grid-template-columns:1fr}.intro-imgs{height:260px}.val-grid{grid-template-columns:repeat(2,1fr)}.obj-grid{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.fg{grid-template-columns:1fr;gap:32px}}
+@media(max-width:768px){.nav-links,.nav-r{display:none}.hbg{display:flex}.cta{flex-direction:column;text-align:center}.sec{padding:56px 6%}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="logo">
-            <div class="logoimg"><img src="./assets/images/IMG_20250410_133846_012.png" alt="logo"></div>
-            <h1><a href="index.html">GSI-TECH</a></h1>
-        </div>
-        <div class="hambuger" id="hamburger">
-            <div class="hambugerlines1 hambugerlines"></div>
-            <div class="hambugerlines2 hambugerlines"></div>
-        </div>
-        <nav>
-            <div class="social-links">
-                <a href="https://www.instagram.com/gsitech.ng/?igsh=MTlha3lhenZmemFweA%3D%3D#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="./404.html"><i class="fa-brands fa-youtube"></i></a>
-            </div>
-            <div class="header-and-navLinks">
-                <div>
-                    <div class="navLinks">
-                        <a href="./about.html">About</a>
-                        <a href="./services.html">Services</a>
-                        <a href="./acctivity.html">Activities</a>
-                        <a href="./accompliment.html">Accomplishments</a>
-                    </div>
-                </div>
-            </div>
-            
-            <button> <a href="./contact.html">Work With Us</a></button>
-            
-        </nav>
-    </header>
-    <nav id="navMenu">
-        <div class="header-and-navLinks">
-            <div>
-                <div class="navLinks">
-                    <ul>
-                        <li><a href="./about.html">About</a></li>
-                        <li><a href="./services.html">Services</a></li>
-                        <li><a href="./acctivity.html">Activities</a></li>
-                        <li><a href="./accompliment.html">Accomplishments</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        
-        <button> <a href="./contact.html">Work With Us</a></button>
+<header>
+  <a href="index.html" class="logo-a">
+    <img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/IMG_20250410_133846_012.png" alt="GSI-TECH">
+    <span class="logo-txt"><span class="logo-red">GSI</span><span class="logo-green">-TECH</span></span>
+  </a>
+  <nav><ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="acctivity.html">Activities</a></li>
+    <li><a href="accompliment.html">Accomplishments</a></li>
+  </ul></nav>
+  <div class="nav-r">
+    <div class="nav-soc">
+      <a href="https://www.instagram.com/gsitech.ng/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="./404.html"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+    <a href="contact.html" class="btn-nav">Work With Us &rarr;</a>
+  </div>
+  <div class="hbg" onclick="document.getElementById('mob').classList.toggle('open')"><span></span><span></span><span></span></div>
+</header>
+<div class="mob" id="mob">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="acctivity.html">Activities</a><a href="accompliment.html">Accomplishments</a>
+  <a href="contact.html" class="btn-nav" style="text-align:center;margin-top:6px">Work With Us</a>
+</div>
 
-        <div class="social-links">
-            <a href="https://www.instagram.com/gsitech.ng/?igsh=MTlha3lhenZmemFweA%3D%3D#"><i class="fa-brands fa-instagram"></i></a>
-            <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="./404.html"><i class="fa-brands fa-youtube"></i></a>
-        </div>
-        
-    </nav>
-    <main class="about-us-main">
-        <div class="about-us-main-intro">
-            <div class="about-us-img">
-                <img src="./assets/images/GSI-image 1.jpg" alt="About us">
-            </div>
-            <div class="about-us-main-intro-text">
-                <h1>About Us</h1>
-                <p>Green-Shield Integrated Technologies G(GSI Tech) is an indigenous organization
-                    incorporated under the Corporate
-                    Affairs Commission (CAC) of Nigeria in conformity
-                    with the Companies and Allied Matters Act of 1990.
-                    It is a growing, dynamic and future-focused social
-                    enterprise consisting of developers and
-                    professionals who believe in creating strategies,
-                    systems, structures and solutions that are aimed at
-                    providing sustainable procedures for the specific
-                    development of people, businesses and
-                    communities. GSI Tech is a frontline implementer of the
-                    training tools developed under the USAID
-                    MARKETS II Project and consolidates
-                    values and capacity garnered through the
-                    project in its ongoing activities within and
-                    around the Niger Delta. 
-                </p>
-            </div>
-        </div>
-        <div class="fishdiv">
-            <div class="p">
-                <h1>Poultry</h1>
-                <p> 
-                    At GSI Tech, poultry is more than farming — it's a strategic tool for food security, income generation, and sustainable agriculture.
-                    We integrate modern poultry management practices with community training programs, helping local farmers scale production while maintaining biosecurity and environmental sustainability. Our team also leverages tech-driven monitoring to boost flock health, optimize feed use, and improve profitability.
-                </p>
-            </div>
-            <div class="fish">
-                <img src="./assets/images/IMG_20250407_145906_829.jpg" alt="">
-            </div>
-        </div>
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>About Us</div>
+    <h1>About GSI-TECH</h1>
+    <p>We are a dynamic, future-focused social enterprise of developers and professionals creating strategies, systems, and solutions for sustainable community development across Nigeria.</p>
+  </div>
+</div>
 
-        <div class="about-us-main-intro">
-            <div class="about-us-img">
-                <img src="./assets/images/IMG_20250407_145907_190.jpg" alt="About us">
-            </div>
-            <div class="about-us-main-intro-text p">
-                <h1>Modern Cultivation</h1>
-                <p>At the core of our planting programs is sustainability.
-                    We support communities with tailored seed selection, efficient irrigation systems, and organic soil enrichment strategies. By combining scientific research with on-the-ground experience, we ensure healthier crops, better harvests, and a greener future for rural agripreneurs.Our approach to farming combines indigenous knowledge with innovative solutions    to      empower smallholder farmers and agribusinesses.
-                    From crop planning and soil management to post-harvest handling, we provide end-to-end support. We use precision farming tools, climate-smart practices, and hands-on capacity-building to increase yields, preserve ecosystems, and create resilient food systems. 
-                
-                </p>
-            </div>
-        </div>
-        <div class="fishdiv">
-            <div class="p">
-                <h1>Produce Processing</h1>
-                <p> 
-                    We promote hygienic and efficient produce processing through modern processing techniques. Our improved kilns reduce harmful emissions, enhance product quality, and meet food safety standards — opening new markets for local livestock farmers. This initiative not only boosts income but also reduces post-harvest losses, preserving nutritional value and community livelihoods.
-                </p>
-            </div>
-            <div class="fish ">
-                <img src="./assets/images/IMG_20250407_145906_494.jpg" alt="">
-            </div>
-        </div>
-        <!-- <div class="On-going-div-main">
-            <h2>Meet the team</h2>
-            <div class="On-going-div">
-                <div class="1">
-                    <img src="./assets/images/CEO2.jpg" alt="CEO">
-                    <h4>MRS YINKA AKINPELU</h4>
-                    <p>CEO</p>
-                </div>
-                <div class="1">
-                    <img src="./assets/images/CEO2.jpg" alt="CEO">
-                    <h4>MRS YINKA AKINPELU</h4>
-                    <p>CEO</p>
-                </div>
-                <div class="1">
-                    <img src="./assets/images/CEO2.jpg" alt="CEO">
-                    <h4>MRS YINKA AKINPELU</h4>
-                    <p>CEO</p>
-                </div>
-                <div class="1">
-                    <img src="./assets/images/CEO2.jpg" alt="CEO">
-                    <h4>MRS YINKA AKINPELU</h4>
-                    <p>CEO</p>
-                </div>
-            </div>
-        </div> -->
-        <div class="line">
-            <h2 class="lineh2">
-                Our thematic areas include:
-            </h2>
-        </div>
-        <div class="objective-div">
-            <div class="objective-div-one">
-                <h4>Our Objectives </h4>
-                <ol>
-                    <li>Agricultural business development services through
-                        enterprise training, mentorship and coaching. We are
-                        particularly into curriculum development and adaptation
-                        tailored to suit specific value chains and enterprises
-                    </li> <br>
-                    <li>Technical capacity support aimed at strengthening local
-                        agricultural value chains.
-                    </li> <br>
-                    <li>Cooperatives management (group dynamics and
-                        leadership courses etc)
-                    </li> <br>
-                    <li>Facilitation of Business Linkages</li> <br>
-                    <li>Project Related Investments</li> <br>
-                </ol>
-            </div>
-            <div class="objective-div-two">
-                <div>
-                    <h4>Core Values</h4>
-                    <p>To be Number One development
-                        solution Provider for sustainable social
-                        and economic growth and wealth for
-                        people, businesses, and communities
-                        in Nigeria and across the globe.
-                    </p>
-                </div>
-                <div class="our-vision-div">
-                    <div class="vision">
-                        <h4>Our Mission</h4>
-                        <p> To maximize available material, human
-                            and agricultural resources, while at the
-                            same time aligning strategically with
-                            development partners who have the
-                            capacity to provide innovative
-                            technologies, resources and the
-                            expertise needed for improving
-                            targets in value chains.</p>
-                    </div>
-                    <div class="value">
-                        <h4>Our Values </h4>
-                        
-                        <ol>
-                            <li> Consistency</li>
-                            <li>Commitment</li>
-                            <li>Quality</li>
-                            <li>Originality</li>
-                            <li>Integrity and</li>
-                            <li>Professionalism</li>
-                        </ol>
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-    <footer>
-        <div class="footermaindiv">
-            <h4>Office
-                Location
-                </h4>
-            <p>
-                Our head office is located at <br>
-                No. 20A, Ondo Avenue, Opposite <br>
-                Ijapo Mega Primary School, Ijapo <br>
-                Estate, Akure, Ondo State.
-            </p>
-        </div>
-        <!-- <div>
-            <div class="footerLogo"></div>
-        </div> -->
-        <div class="footermaindiv">
-            <h4>Contact</h4>
-            <div>
-                <p>+234-90 930 29166</p>
-                <p>+234-80 338 53384</p>
-            </div>
-            <div>
-                <p>+234-90 930 29167</p>
-                <p>+234-80 236 32230</p>
-            </div>
-            <div class="email">Email: gsitech.ng@gmail.com </div>
-        </div>
-        <div class="footermaindiv">
-            <div>
-                <h3>GREEN-SHEILD INTEGRATED</h3>
-                <P>TECHNOLOGIES NIG.LTD</P>
-            </div>
-            <form action="https://api.comfyform.com/s/67f4d96433b08b1d366d42bd" method="POST">
-                <input type="email" name="Email Address" id="email" placeholder="Email Address" required>
-                <button type="submit" class="submit">Submit</button>
-            </form>
-        </div>
-    </footer>
-    <script src="./main.js"></script>
-</body>
-</html>
+<section class="sec sec-white">
+  <div class="intro-grid">
+    <div class="intro-imgs reveal">
+      <img class="im-main" src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/farm gathering.jpg" alt="GSI-TECH Team">
+      <img class="im-sub" src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/seminar class.jpg" alt="Training">
+      <div class="im-badge"><img src="https://raw.githubusercontent.com/ADINNU1/GSITECH/main/assets/images/IMG_20250410_133846_012.png" alt="Logo"></div>
+    </div>
+    <div class="intro-text">
+      <div class="stag">Who We Are</div>
+      <h2 class="sec-title">Green-Shield Integrated Technologies</h2>
+      <p>Green-Shield Integrated Technologies (GSI-TECH) Nig. Ltd is incorporated under Nigeria's Corporate Affairs Commission. We are a dynamic, future-focused social enterprise of developers and professionals — creating strategies, systems, and solutions for sustainable community development.</p>
+      <p>We are a frontline implementer of training tools developed under the USAID MARKETS II Project, consolidating values and capacity across the Niger Delta and beyond. Our work targets producers, processors, agro-dealers, and development organisations across agricultural value chains.</p>
+      <p>Based in Akure, Ondo State, GSI-TECH has been actively building human and institutional capacity since 2015 — delivering measurable impact across Ondo and Oyo States in areas of poultry, cassava, aquaculture, and livestock development.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="stag">Our Focus Areas</div>
+  <h2 class="sec-title" style="margin-bottom:36px">What We Do</h2>
+  <div class="pillars">
+    <div class="pillar reveal"><div class="pillar-icon"><i class="fa-solid fa-egg"></i></div><h4>Poultry Development</h4><p>Hands-on enterprise training for poultry producers covering hatching, brooding, rearing, and marketing — building sustainable livelihoods across value chains.</p></div>
+    <div class="pillar reveal"><div class="pillar-icon"><i class="fa-solid fa-wheat-awn"></i></div><h4>Modern Cultivation</h4><p>Practical training in modern crop cultivation techniques — from land preparation to harvesting — empowering smallholder farmers to increase yields.</p></div>
+    <div class="pillar reveal"><div class="pillar-icon"><i class="fa-solid fa-industry"></i></div><h4>Produce Processing</h4><p>Training in post-harvest handling, value addition, and processing — helping reduce losses and improve incomes across cassava, fisheries, and leather value chains.</p></div>
+    <div class="pillar reveal"><div class="pillar-icon"><i class="fa-solid fa-cow"></i></div><h4>Livestock Agribusiness</h4><p>Livestock training covers production, processing, and marketing for goats, pigs, and cattle — building enterprise capacity for rural producers across Ondo State.</p></div>
+    <div class="pillar reveal"><div class="pillar-icon"><i class="fa-solid fa-graduation-cap"></i></div><h4>Internship &amp; Mentorship</h4><p>Students, NYSC members, and post-graduates gain real-world agricultural enterprise skills through our structured internship programme.</p></div>
+    <div class="pillar reveal"><div class="pillar-icon"><i class="fa-solid fa-users"></i></div><h4>Community Development</h4><p>We partner with NGOs, governments, and private sector players to design and implement community-level programmes that drive inclusive agricultural growth.</p></div>
+  </div>
+</section>
+
+<section class="sec sec-dark">
+  <div class="stag stag-w">What Drives Us</div>
+  <h2 class="sec-title sec-title-w" style="margin-bottom:36px">Our Objectives</h2>
+  <div class="obj-grid">
+    <div class="obj reveal"><div class="obj-num">01</div><div class="obj-text"><h5>Sustainable Capacity Building</h5><p>Deliver impactful training and capacity development across agricultural value chains in Nigeria.</p></div></div>
+    <div class="obj reveal"><div class="obj-num">02</div><div class="obj-text"><h5>Market Linkage</h5><p>Connect smallholder producers to profitable markets through structured business linkage and value chain services.</p></div></div>
+    <div class="obj reveal"><div class="obj-num">03</div><div class="obj-text"><h5>Youth &amp; Women Empowerment</h5><p>Equip young people and women entrepreneurs with enterprise skills and resources through targeted programmes.</p></div></div>
+    <div class="obj reveal"><div class="obj-num">04</div><div class="obj-text"><h5>Technology Adoption</h5><p>Facilitate access to innovative agricultural technologies that maximize productivity and sustainability.</p></div></div>
+    <div class="obj reveal"><div class="obj-num">05</div><div class="obj-text"><h5>Agribusiness Development</h5><p>Support the growth of agribusinesses through consultancy, planning, and strategic advisory services.</p></div></div>
+    <div class="obj reveal"><div class="obj-num">06</div><div class="obj-text"><h5>Community Impact</h5><p>Drive measurable social and economic growth at the community level across Nigeria and beyond.</p></div></div>
+  </div>
+</section>
+
+<section class="sec sec-white">
+  <div class="stag">What We Stand For</div>
+  <h2 class="sec-title" style="margin-bottom:36px">Our Core Values</h2>
+  <div class="val-grid">
+    <div class="val reveal"><div class="val-icon"><i class="fa-solid fa-rotate"></i></div><h4>Consistency</h4><p>We deliver reliably on every commitment we make to partners, communities, and stakeholders.</p></div>
+    <div class="val reveal"><div class="val-icon"><i class="fa-solid fa-shield-halved"></i></div><h4>Integrity</h4><p>Transparent and ethical operations at every level — from field implementation to board decisions.</p></div>
+    <div class="val reveal"><div class="val-icon"><i class="fa-solid fa-star"></i></div><h4>Quality</h4><p>Excellence in every training, programme, and solution we design and deliver for our clients.</p></div>
+    <div class="val reveal"><div class="val-icon"><i class="fa-solid fa-lightbulb"></i></div><h4>Innovation</h4><p>Combining indigenous knowledge with modern technologies to create lasting agricultural solutions.</p></div>
+  </div>
+</section>
+
+<div class="cta">
+  <div><h2>Partner with us to create impact</h2><p>Let's build sustainable agricultural solutions for your community or organisation.</p></div>
+  <a href="contact.html" class="btn-wh">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <span class="fb-logo"><span style="color:var(--red)">GSI</span><span style="color:var(--green-light)">-TECH</span></span>
+      <p>Green-Shield Integrated Technologies Nig. Ltd — your certified guide to sustainable agriculture and community development across Nigeria.</p>
+      <div class="fsoc">
+        <a href="https://www.instagram.com/gsitech.ng/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="./404.html"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="fc">
+      <h5>Contact Us</h5>
+      <address>
+        <div class="cr"><i class="fa-solid fa-location-dot"></i>No. 20A, Ondo Avenue, Ijapo Estate, Akure, Ondo State.</div>
+        <div class="cr" style="margin-top:8px"><i class="fa-solid fa-phone"></i>+234-90 930 29166</div>
+        <div class="cr"><i class="fa-solid fa-phone"></i>+234-80 338 53384</div>
+        <div class="cr"><i class="fa-solid fa-phone"></i>+234-90 930 29167</div>
+        <div class="cr"><i class="fa-solid fa-phone"></i>+234-80 236 32230</div>
+        <div class="cr" style="margin-top:5px"><i class="fa-solid fa-envelope"></i>gsitech.ng@gmail.com</div>
+      </address>
+    </div>
+    <div class="fc">
+      <h5>Stay Updated</h5>
+      <p class="fc-sub">Subscribe for news on programmes, training opportunities, and impact stories.</p>
+      <form class="fem" action="https://api.comfyform.com/s/67f4d96433b08b1d366d42bd" method="POST">
+        <input type="email" name="Email Address" placeholder="Your email address" required>
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="fbot">
+    <p>&copy; 2025 Green-Shield Integrated Technologies Nig. Ltd. All rights reserved.</p>
+    <p>Akure, Ondo State, Nigeria</p>
+  </div>
+</footer>
+<script>const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('revealed')})},{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el))</script>
+</body></html>
